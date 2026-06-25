@@ -1,0 +1,6 @@
+inputs:
+  nixpkgs:
+    url: github:NixOS/nixpkgs/nixpkgs-unstable
+  sirno:
+    url: github:LighghtEeloo/sirno/main
+    flake: true

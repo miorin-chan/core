@@ -1,0 +1,6 @@
+/sirno-core-lake/
+.devenv/
+.devenv.flake.nix
+.direnv/
+devenv.lock
+
